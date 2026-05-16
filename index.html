@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="theme-color" content="#7c5cff">
+    <meta name="description" content="Детский психолог Мария Соколова — помощь детям и подросткам с тревожностью, страхами, агрессией, школьными трудностями. Онлайн и очные консультации.">
+    <meta name="keywords" content="детский психолог, психолог для ребенка, детская психология, психолог онлайн, помощь подростку">
+    <meta property="og:title" content="Мария Соколова — детский и подростковый психолог">
+    <meta property="og:description" content="Бережная помощь детям и родителям. 10+ лет опыта. Первая консультация со скидкой 30%.">
+    <meta property="og:type" content="website">
+    <title>Мария Соколова — детский психолог | Помощь детям и подросткам</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧸</text></svg>">
+</head>
+<body>
+    <!-- Animated background blobs -->
+    <div class="bg-blobs" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="#" class="logo" aria-label="Главная">
+                <span class="logo__icon">🧸</span>
+                <span class="logo__text">Мария Соколова</span>
+            </a>
+            <nav class="nav" id="nav">
+                <a href="#services" class="nav__link">Услуги</a>
+                <a href="#about" class="nav__link">Обо мне</a>
+                <a href="#process" class="nav__link">Как проходит</a>
+                <a href="#reviews" class="nav__link">Отзывы</a>
+                <a href="#pricing" class="nav__link">Тарифы</a>
+                <a href="#faq" class="nav__link">Вопросы</a>
+            </nav>
+            <a href="#contact" class="btn btn--primary header__cta">Записаться</a>
+            <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container hero__inner">
+            <div class="hero__content reveal">
+                <div class="badge">
+                    <span class="badge__dot"></span>
+                    Принимаю новых клиентов
+                </div>
+                <h1 class="hero__title">
+                    Помогаю детям <span class="grad-text">расти счастливыми</span> и уверенными в себе
+                </h1>
+                <p class="hero__subtitle">
+                    Бережная работа с детьми и подростками от 3 до 17 лет.
+                    Тревожность, страхи, агрессия, школьные трудности, отношения в семье — приходите, разберёмся вместе.
+                </p>
+                <div class="hero__actions">
+                    <a href="#contact" class="btn btn--primary btn--lg">
+                        Записаться на консультацию
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
+                    <a href="#services" class="btn btn--ghost btn--lg">Узнать больше</a>
+                </div>
+                <div class="hero__stats">
+                    <div class="stat">
+                        <div class="stat__num">10<span>+</span></div>
+                        <div class="stat__label">лет опыта</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat__num">800<span>+</span></div>
+                        <div class="stat__label">семей</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat__num">4.9<span>★</span></div>
+                        <div class="stat__label">средний рейтинг</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero__visual reveal" data-delay="200">
+                <div class="hero__card hero__card--main">
+                    <div class="hero__avatar" aria-hidden="true">
+                        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                                    <stop offset="0%" stop-color="#ffd6e7"/>
+                                    <stop offset="100%" stop-color="#c7b8ff"/>
+                                </linearGradient>
+                                <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+                                    <stop offset="0%" stop-color="#7c5cff"/>
+                                    <stop offset="100%" stop-color="#ff7ab0"/>
+                                </linearGradient>
+                            </defs>
+                            <circle cx="100" cy="100" r="95" fill="url(#g1)"/>
+                            <circle cx="100" cy="85" r="32" fill="#fff3e6"/>
+                            <path d="M50 180 Q100 130 150 180 Z" fill="url(#g2)"/>
+                            <circle cx="90" cy="82" r="3" fill="#3a2a5c"/>
+                            <circle cx="110" cy="82" r="3" fill="#3a2a5c"/>
+                            <path d="M88 95 Q100 105 112 95" stroke="#3a2a5c" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="hero__info">
+                        <div class="hero__name">Мария Соколова</div>
+                        <div class="hero__role">Детский и подростковый психолог</div>
+                        <div class="hero__tags">
+                            <span class="tag">КПТ</span>
+                            <span class="tag">Игровая терапия</span>
+                            <span class="tag">Арт-терапия</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero__card hero__card--float hero__card--1">
+                    <div class="float__emoji">💜</div>
+                    <div>
+                        <div class="float__title">Безопасное пространство</div>
+                        <div class="float__sub">конфиденциально</div>
+                    </div>
+                </div>
+                <div class="hero__card hero__card--float hero__card--2">
+                    <div class="float__emoji">🎈</div>
+                    <div>
+                        <div class="float__title">Игровой подход</div>
+                        <div class="float__sub">детям комфортно</div>
+                    </div>
+                </div>
+                <div class="hero__card hero__card--float hero__card--3">
+                    <div class="float__emoji">⏱</div>
+                    <div>
+                        <div class="float__title">Запись за 1 день</div>
+                        <div class="float__sub">онлайн и очно</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero__scroll" aria-hidden="true">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- Problems -->
+    <section class="section problems">
+        <div class="container">
+            <div class="section__head reveal">
+                <div class="eyebrow">С чем приходят родители</div>
+                <h2 class="section__title">Если вам знакома хоть одна <span class="grad-text">из этих ситуаций</span> — мы поможем</h2>
+            </div>
+            <div class="problems__grid">
+                <div class="problem-card reveal" data-delay="0">
+                    <div class="problem-card__icon">😟</div>
+                    <h3>Тревожность и страхи</h3>
+                    <p>Ребёнок боится темноты, остаться один, не хочет идти в школу или сад, плохо засыпает.</p>
+                </div>
+                <div class="problem-card reveal" data-delay="100">
+                    <div class="problem-card__icon">😤</div>
+                    <h3>Агрессия и истерики</h3>
+                    <p>Срывы по любому поводу, драки, упрямство, сложности с управлением эмоциями.</p>
+                </div>
+                <div class="problem-card reveal" data-delay="200">
+                    <div class="problem-card__icon">📚</div>
+                    <h3>Проблемы в школе</h3>
+                    <p>Не хочет учиться, конфликты с учителями и одноклассниками, буллинг, низкая самооценка.</p>
+                </div>
+                <div class="problem-card reveal" data-delay="0">
+                    <div class="problem-card__icon">🤐</div>
+                    <h3>Замкнутость</h3>
+                    <p>Подросток отдалился, ушёл в себя, перестал делиться, конфликты с родителями и сверстниками.</p>
+                </div>
+                <div class="problem-card reveal" data-delay="100">
+                    <div class="problem-card__icon">💔</div>
+                    <h3>Травмы и потери</h3>
+                    <p>Развод родителей, смерть близкого, переезд, серьёзный стресс или испуг.</p>
+                </div>
+                <div class="problem-card reveal" data-delay="200">
+                    <div class="problem-card__icon">📱</div>
+                    <h3>Гаджеты и зависимость</h3>
+                    <p>Чрезмерное увлечение играми, соцсетями, замкнутый круг вины и конфликтов в семье.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section__head reveal">
+                <div class="eyebrow">Услуги</div>
+                <h2 class="section__title">Подберём <span class="grad-text">подходящий формат</span> для вашей семьи</h2>
+                <p class="section__sub">Работаю индивидуально с детьми, подростками и родителями. Очно в Москве и онлайн в любой точке мира.</p>
+            </div>
+            <div class="services__grid">
+                <article class="service-card reveal">
+                    <div class="service-card__top">
+                        <div class="service-card__emoji">🧒</div>
+                        <h3>Консультация ребёнка</h3>
+                    </div>
+                    <p>Индивидуальная встреча 50 минут. Через игру, рисунок, разговор мягко выясняем причину и подбираем стратегию.</p>
+                    <ul class="service-card__list">
+                        <li>Возраст 3–17 лет</li>
+                        <li>КПТ, песочная и арт-терапия</li>
+                        <li>Очно и онлайн</li>
+                    </ul>
+                    <a href="#contact" class="service-card__link">Записаться →</a>
+                </article>
+                <article class="service-card service-card--featured reveal" data-delay="100">
+                    <div class="service-card__badge">Популярное</div>
+                    <div class="service-card__top">
+                        <div class="service-card__emoji">👨‍👩‍👧</div>
+                        <h3>Семейная сессия</h3>
+                    </div>
+                    <p>Работа с системой «ребёнок + родители». Помогаю наладить контакт, договориться и услышать друг друга.</p>
+                    <ul class="service-card__list">
+                        <li>90 минут</li>
+                        <li>До 4 участников</li>
+                        <li>Конкретные инструменты</li>
+                    </ul>
+                    <a href="#contact" class="service-card__link">Записаться →</a>
+                </article>
+                <article class="service-card reveal" data-delay="200">
+                    <div class="service-card__top">
+                        <div class="service-card__emoji">🌱</div>
+                        <h3>Родительская поддержка</h3>
+                    </div>
+                    <p>Только для родителей: как реагировать на истерики, говорить о сложном, выстроить границы без скандалов.</p>
+                    <ul class="service-card__list">
+                        <li>50 минут</li>
+                        <li>Без присутствия ребёнка</li>
+                        <li>Чек-листы и материалы</li>
+                    </ul>
+                    <a href="#contact" class="service-card__link">Записаться →</a>
+                </article>
+                <article class="service-card reveal">
+                    <div class="service-card__top">
+                        <div class="service-card__emoji">📋</div>
+                        <h3>Психодиагностика</h3>
+                    </div>
+                    <p>Комплексная оценка: эмоциональное состояние, особенности развития, готовность к школе, отношения в семье.</p>
+                    <ul class="service-card__list">
+                        <li>2–3 встречи</li>
+                        <li>Развёрнутое заключение</li>
+                        <li>Рекомендации</li>
+                    </ul>
+                    <a href="#contact" class="service-card__link">Записаться →</a>
+                </article>
+                <article class="service-card reveal" data-delay="100">
+                    <div class="service-card__top">
+                        <div class="service-card__emoji">🎓</div>
+                        <h3>Сопровождение подростка</h3>
+                    </div>
+                    <p>Долгосрочная программа для подростков 12–17 лет: уверенность, отношения, профориентация, кризисы.</p>
+                    <ul class="service-card__list">
+                        <li>От 8 встреч</li>
+                        <li>Поддержка в мессенджере</li>
+                        <li>Индивидуальный план</li>
+                    </ul>
+                    <a href="#contact" class="service-card__link">Записаться →</a>
+                </article>
+                <article class="service-card reveal" data-delay="200">
+                    <div class="service-card__top">
+                        <div class="service-card__emoji">💬</div>
+                        <h3>Срочная консультация</h3>
+                    </div>
+                    <p>Когда нужно прямо сейчас: острая ситуация, конфликт, паника, потеря. Запись в течение дня.</p>
+                    <ul class="service-card__list">
+                        <li>В течение 24 часов</li>
+                        <li>Онлайн</li>
+                        <li>50 минут</li>
+                    </ul>
+                    <a href="#contact" class="service-card__link">Записаться →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+        <div class="container about__inner">
+            <div class="about__visual reveal">
+                <div class="about__photo">
+                    <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                        <defs>
+                            <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#ffd6e7"/>
+                                <stop offset="100%" stop-color="#c7b8ff"/>
+                            </linearGradient>
+                        </defs>
+                        <rect width="400" height="500" fill="url(#bgGrad)"/>
+                        <circle cx="200" cy="170" r="80" fill="#fff3e6"/>
+                        <path d="M120 380 Q200 280 280 380 L280 500 L120 500 Z" fill="#7c5cff"/>
+                        <circle cx="180" cy="165" r="5" fill="#3a2a5c"/>
+                        <circle cx="220" cy="165" r="5" fill="#3a2a5c"/>
+                        <path d="M178 195 Q200 215 222 195" stroke="#3a2a5c" stroke-width="4" fill="none" stroke-linecap="round"/>
+                        <path d="M140 130 Q200 80 260 130 Q255 100 200 95 Q145 100 140 130" fill="#5a3d8f"/>
+                    </svg>
+                    <div class="about__badge">
+                        <div class="about__badge-num">10+</div>
+                        <div class="about__badge-text">лет<br>практики</div>
+                    </div>
+                </div>
+            </div>
+            <div class="about__content reveal" data-delay="150">
+                <div class="eyebrow">Обо мне</div>
+                <h2 class="section__title">Привет! Меня зовут <span class="grad-text">Мария</span></h2>
+                <p class="about__lead">
+                    Я детский и подростковый психолог. Более 10 лет помогаю детям проживать сложные эмоции,
+                    а родителям — лучше понимать своих детей и выстраивать тёплые отношения в семье.
+                </p>
+                <ul class="about__list">
+                    <li>
+                        <span class="check">✓</span>
+                        Магистр клинической психологии, МГУ им. Ломоносова
+                    </li>
+                    <li>
+                        <span class="check">✓</span>
+                        Сертифицированный КПТ-терапевт (Beck Institute)
+                    </li>
+                    <li>
+                        <span class="check">✓</span>
+                        Специалист по игровой и песочной терапии
+                    </li>
+                    <li>
+                        <span class="check">✓</span>
+                        Регулярная супервизия и личная терапия
+                    </li>
+                    <li>
+                        <span class="check">✓</span>
+                        Член Ассоциации детских психологов России
+                    </li>
+                </ul>
+                <a href="#contact" class="btn btn--primary">Записаться на встречу</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section process" id="process">
+        <div class="container">
+            <div class="section__head reveal">
+                <div class="eyebrow">Как проходит работа</div>
+                <h2 class="section__title">Прозрачно и <span class="grad-text">безопасно</span> на каждом этапе</h2>
+            </div>
+            <div class="process__steps">
+                <div class="step reveal">
+                    <div class="step__num">01</div>
+                    <h3>Заявка</h3>
+                    <p>Оставляете запрос на сайте. Я перезваниваю в течение часа в рабочее время, отвечаю на все вопросы.</p>
+                </div>
+                <div class="step reveal" data-delay="100">
+                    <div class="step__num">02</div>
+                    <h3>Знакомство</h3>
+                    <p>Бесплатный 15-минутный звонок: обсуждаем ситуацию, я рассказываю о подходе, договариваемся о встрече.</p>
+                </div>
+                <div class="step reveal" data-delay="200">
+                    <div class="step__num">03</div>
+                    <h3>Первая встреча</h3>
+                    <p>Знакомимся с ребёнком в игровой форме. Если работаем с подростком — выстраиваем доверие, говорим о его запросе.</p>
+                </div>
+                <div class="step reveal" data-delay="300">
+                    <div class="step__num">04</div>
+                    <h3>Регулярные сессии</h3>
+                    <p>1–2 раза в неделю работаем с запросом. Параллельно даю родителям обратную связь и домашние задания.</p>
+                </div>
+                <div class="step reveal" data-delay="400">
+                    <div class="step__num">05</div>
+                    <h3>Результат</h3>
+                    <p>Через 5–8 сессий видим первые изменения. Заканчиваем, когда запрос решён — без удержания клиента.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section reviews" id="reviews">
+        <div class="container">
+            <div class="section__head reveal">
+                <div class="eyebrow">Отзывы</div>
+                <h2 class="section__title">Что говорят <span class="grad-text">родители</span></h2>
+            </div>
+            <div class="reviews__grid">
+                <article class="review reveal">
+                    <div class="review__stars">★★★★★</div>
+                    <p>«Сын перестал бояться идти в школу после 6 встреч. Мария нашла к нему подход с первой минуты — он сам просится на следующее занятие!»</p>
+                    <div class="review__author">
+                        <div class="avatar avatar--1">А</div>
+                        <div>
+                            <div class="review__name">Анна, мама Тимофея (8 лет)</div>
+                            <div class="review__date">март 2026</div>
+                        </div>
+                    </div>
+                </article>
+                <article class="review reveal" data-delay="100">
+                    <div class="review__stars">★★★★★</div>
+                    <p>«Дочь-подросток снова разговаривает со мной. Я думала, мы потеряли её навсегда. Спасибо за бережность и профессионализм!»</p>
+                    <div class="review__author">
+                        <div class="avatar avatar--2">Е</div>
+                        <div>
+                            <div class="review__name">Екатерина, мама Софии (14 лет)</div>
+                            <div class="review__date">февраль 2026</div>
+                        </div>
+                    </div>
+                </article>
+                <article class="review reveal" data-delay="200">
+                    <div class="review__stars">★★★★★</div>
+                    <p>«Развод сильно ударил по детям. Мария помогла нам пройти этот период экологично — без травм для младших. Очень благодарны.»</p>
+                    <div class="review__author">
+                        <div class="avatar avatar--3">М</div>
+                        <div>
+                            <div class="review__name">Михаил, папа двоих детей</div>
+                            <div class="review__date">январь 2026</div>
+                        </div>
+                    </div>
+                </article>
+                <article class="review reveal">
+                    <div class="review__stars">★★★★★</div>
+                    <p>«Истерики 4-летки сводили с ума. После 4 родительских консультаций я научилась реагировать иначе — и дома стало спокойно.»</p>
+                    <div class="review__author">
+                        <div class="avatar avatar--4">О</div>
+                        <div>
+                            <div class="review__name">Ольга, мама Маши (4 года)</div>
+                            <div class="review__date">апрель 2026</div>
+                        </div>
+                    </div>
+                </article>
+                <article class="review reveal" data-delay="100">
+                    <div class="review__stars">★★★★★</div>
+                    <p>«Работаем онлайн уже полгода. Сын с СДВГ заметно собраннее в школе, учитель удивляется прогрессу. Спасибо!»</p>
+                    <div class="review__author">
+                        <div class="avatar avatar--5">Н</div>
+                        <div>
+                            <div class="review__name">Наталья, мама Артёма (10 лет)</div>
+                            <div class="review__date">март 2026</div>
+                        </div>
+                    </div>
+                </article>
+                <article class="review reveal" data-delay="200">
+                    <div class="review__stars">★★★★★</div>
+                    <p>«Дочка перестала грызть ногти и стала спокойнее засыпать. Мария — волшебница, но при этом очень опытный профессионал.»</p>
+                    <div class="review__author">
+                        <div class="avatar avatar--6">И</div>
+                        <div>
+                            <div class="review__name">Ирина, мама Алисы (7 лет)</div>
+                            <div class="review__date">февраль 2026</div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section pricing" id="pricing">
+        <div class="container">
+            <div class="section__head reveal">
+                <div class="eyebrow">Тарифы</div>
+                <h2 class="section__title">Понятные цены <span class="grad-text">без сюрпризов</span></h2>
+                <p class="section__sub">Первая встреча — со скидкой 30%, чтобы вы могли спокойно принять решение.</p>
+            </div>
+            <div class="pricing__grid">
+                <article class="plan reveal">
+                    <div class="plan__name">Разовая</div>
+                    <div class="plan__price">
+                        <span class="plan__amount">3 500 ₽</span>
+                        <span class="plan__unit">/ сессия</span>
+                    </div>
+                    <div class="plan__desc">Одна консультация 50 минут — для разовых вопросов или первого знакомства.</div>
+                    <ul class="plan__list">
+                        <li>Очно или онлайн</li>
+                        <li>Ребёнок или родители</li>
+                        <li>Письменные рекомендации</li>
+                        <li>Поддержка 3 дня после</li>
+                    </ul>
+                    <a href="#contact" class="btn btn--ghost btn--block">Выбрать</a>
+                </article>
+                <article class="plan plan--featured reveal" data-delay="100">
+                    <div class="plan__badge">Лучший выбор</div>
+                    <div class="plan__name">Курс 5 встреч</div>
+                    <div class="plan__price">
+                        <span class="plan__amount">15 000 ₽</span>
+                        <span class="plan__unit">/ пакет</span>
+                    </div>
+                    <div class="plan__desc">Базовая работа с запросом. Экономия 2 500 ₽ по сравнению с разовыми.</div>
+                    <ul class="plan__list">
+                        <li>5 сессий по 50 минут</li>
+                        <li>План работы</li>
+                        <li>Домашние задания</li>
+                        <li>Поддержка в мессенджере</li>
+                        <li>Подарок: чек-лист для родителей</li>
+                    </ul>
+                    <a href="#contact" class="btn btn--primary btn--block">Выбрать</a>
+                </article>
+                <article class="plan reveal" data-delay="200">
+                    <div class="plan__name">Сопровождение</div>
+                    <div class="plan__price">
+                        <span class="plan__amount">28 000 ₽</span>
+                        <span class="plan__unit">/ месяц</span>
+                    </div>
+                    <div class="plan__desc">Глубокая работа: 8 встреч в месяц, постоянная связь и максимум внимания.</div>
+                    <ul class="plan__list">
+                        <li>8 сессий + 2 родительских</li>
+                        <li>Связь 24/7 в мессенджере</li>
+                        <li>Психодиагностика в подарок</li>
+                        <li>Отчёт о динамике</li>
+                        <li>Скидка 15% от обычной цены</li>
+                    </ul>
+                    <a href="#contact" class="btn btn--ghost btn--block">Выбрать</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+        <div class="container faq__inner">
+            <div class="faq__head reveal">
+                <div class="eyebrow">FAQ</div>
+                <h2 class="section__title">Частые <span class="grad-text">вопросы</span></h2>
+                <p class="section__sub">Не нашли ответ? Напишите мне — отвечу лично.</p>
+                <a href="#contact" class="btn btn--primary">Задать вопрос</a>
+            </div>
+            <div class="faq__list reveal" data-delay="150">
+                <details class="faq-item">
+                    <summary>С какого возраста можно работать с психологом?</summary>
+                    <div class="faq-item__body">Я работаю с детьми от 3 лет. До 3 лет основной фокус — на работе с родителями: ребёнок «настраивается» через атмосферу в семье.</div>
+                </details>
+                <details class="faq-item">
+                    <summary>Нужно ли быть на сессии вместе с ребёнком?</summary>
+                    <div class="faq-item__body">С детьми до 5–6 лет — да, родитель присутствует. С детьми постарше первая встреча обычно совместная, а далее ребёнок занимается один, а родитель получает короткий фидбэк после.</div>
+                </details>
+                <details class="faq-item">
+                    <summary>Что вы говорите родителям о содержании сессий?</summary>
+                    <div class="faq-item__body">Я делюсь общим направлением работы, рекомендациями и динамикой, но сохраняю конфиденциальность ребёнка — особенно подростка. Это базовое условие доверия.</div>
+                </details>
+                <details class="faq-item">
+                    <summary>Сколько встреч понадобится?</summary>
+                    <div class="faq-item__body">В среднем 5–10 сессий. С простыми запросами — иногда хватает 3–4 встреч. С травмами и сложными состояниями работаем дольше. План обсуждаем после первой встречи.</div>
+                </details>
+                <details class="faq-item">
+                    <summary>Как проходят онлайн-сессии с ребёнком?</summary>
+                    <div class="faq-item__body">У меня большая база интерактивных материалов: рисование на доске, игры, истории. Дети охотно включаются. Главное — стабильный интернет и тихое место.</div>
+                </details>
+                <details class="faq-item">
+                    <summary>Что если ребёнок не захочет идти?</summary>
+                    <div class="faq-item__body">Это нормально и часто бывает. Мы обсудим это с вами и подготовим ребёнка. Я не работаю «через силу» — моя задача сделать так, чтобы ребёнок сам захотел вернуться.</div>
+                </details>
+                <details class="faq-item">
+                    <summary>Есть ли возврат, если не подошло?</summary>
+                    <div class="faq-item__body">Да. Если после первой сессии вы понимаете, что не подходим друг другу — возвращаю полную стоимость. По пакетам — возврат за неиспользованные сессии в течение 30 дней.</div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="contact__card reveal">
+                <div class="contact__content">
+                    <div class="eyebrow eyebrow--light">Запись на консультацию</div>
+                    <h2 class="contact__title">Сделайте первый шаг — <span class="grad-text grad-text--light">это уже половина пути</span></h2>
+                    <p class="contact__sub">Оставьте контакты, и я свяжусь с вами в течение часа в рабочее время. Первая встреча — со скидкой 30%.</p>
+                    <ul class="contact__benefits">
+                        <li>✓ Конфиденциально — данные не передаются третьим лицам</li>
+                        <li>✓ Бесплатный 15-минутный звонок-знакомство</li>
+                        <li>✓ Возврат полной стоимости, если не подошли</li>
+                    </ul>
+                </div>
+                <form class="contact__form" id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="name">Как вас зовут?</label>
+                        <input type="text" id="name" name="name" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Телефон</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="age">Возраст ребёнка</label>
+                        <select id="age" name="age" required>
+                            <option value="">Выберите возраст</option>
+                            <option>3–6 лет</option>
+                            <option>7–10 лет</option>
+                            <option>11–13 лет</option>
+                            <option>14–17 лет</option>
+                            <option>Консультация для родителей</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Кратко о запросе (необязательно)</label>
+                        <textarea id="message" name="message" placeholder="Что беспокоит? Например: тревожность, проблемы в школе..." rows="3"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--block btn--lg">
+                        <span class="btn__text">Записаться со скидкой 30%</span>
+                        <span class="btn__loader" aria-hidden="true"></span>
+                    </button>
+                    <div class="form__note">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой конфиденциальности</a></div>
+                    <div class="form__success" id="formSuccess" role="status" aria-live="polite">
+                        <div class="form__success-icon">🎉</div>
+                        <div>
+                            <div class="form__success-title">Заявка принята!</div>
+                            <div class="form__success-text">Я свяжусь с вами в течение часа.</div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__col">
+                <a href="#" class="logo logo--light">
+                    <span class="logo__icon">🧸</span>
+                    <span class="logo__text">Мария Соколова</span>
+                </a>
+                <p class="footer__desc">Детский и подростковый психолог. Бережно. Профессионально. С теплом.</p>
+            </div>
+            <div class="footer__col">
+                <h4>Разделы</h4>
+                <a href="#services">Услуги</a>
+                <a href="#about">Обо мне</a>
+                <a href="#reviews">Отзывы</a>
+                <a href="#pricing">Тарифы</a>
+                <a href="#faq">Вопросы</a>
+            </div>
+            <div class="footer__col">
+                <h4>Контакты</h4>
+                <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+                <a href="mailto:hello@sokolova-psy.ru">hello@sokolova-psy.ru</a>
+                <a href="#">Москва, м. Кропоткинская</a>
+            </div>
+            <div class="footer__col">
+                <h4>Соцсети</h4>
+                <div class="footer__social">
+                    <a href="#" aria-label="Telegram" class="social-btn">TG</a>
+                    <a href="#" aria-label="Instagram" class="social-btn">IG</a>
+                    <a href="#" aria-label="VK" class="social-btn">VK</a>
+                    <a href="#" aria-label="YouTube" class="social-btn">YT</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="container footer__copy">
+                <span>© 2026 Мария Соколова. Все права защищены.</span>
+                <span><a href="#">Политика конфиденциальности</a> · <a href="#">Оферта</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating CTA -->
+    <a href="#contact" class="float-cta" aria-label="Записаться">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Записаться</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
